@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20049: NAM Grand Challenge in Healthy Longevity, Compression of Morbidity, and Equity Gap Closure",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20049: Enabling Healthful Aging for All (Dzau et al., NEJM 2019)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "healthy-longevity",
+    "aging",
+    "public-health",
+    "hlth-20049"
+  ]
+}
