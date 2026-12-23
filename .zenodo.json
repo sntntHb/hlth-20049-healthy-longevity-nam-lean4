@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20049: NAM Grand Challenge in Healthy Longevity, Compression of Morbidity, and Equity Gap Closure",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20049: Enabling Healthful Aging for All (Dzau et al., NEJM 2019)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20049: NAM Grand Challenge in Healthy Longevity, Compression of Morbidity, and Equity Gap Closure",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20049</strong> (Victor J. Dzau, Sharon K. Inouye, John W. Rowe, Elizabeth Finkelman, and Tadataka Yamada, <em>Enabling Healthful Aging for All — The National Academy of Medicine Grand Challenge in Healthy Longevity</em>, <em>New England Journal of Medicine</em>, 2019, DOI: 10.1056/NEJMp1912298), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>NAM Grand Challenge in Healthy Longevity, Compression of Morbidity, and Equity Gap Closure</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>compression_of_morbidity_identity</code> (compression of morbidity identity) establishes <code>(L − H1) − (L − H2) = H2 − H1 ∧ L − H2 &lt; L − H1 ∧ (L − H1) / L − (L − H2) / L = (H2 − H1) / L ∧ (L − H2) / L &lt; (L − H1) / L</code>; (2) <code>healthspan_equity_gap_closure</code> (healthspan equity gap closure) establishes <code>HH − (HL + dH) = (HH − HL) − dH ∧ HH − (HL + dH) &lt; HH − HL</code>; (3) <code>prevention_social_infrastructure_supermodularity</code> (prevention social infrastructure supermodularity) establishes <code>(p + dp) · (s + ds) − p · s = p · ds + s · dp + dp · ds ∧ p · ds + s · dp &lt; (p + dp) · (s + ds) − p · s</code>; (4) <code>population_healthspan_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · h0 i) &lt; finSum (fun i =&gt; N i · h1 i)</code>). A concrete exact-rational witness <code>healthy_longevity_nam_witness</code> over <code>RatQ</code> verifies <code>L = 85, H1 = 68, H2 = 76</code> satisfying <code>(L − H1) − (L − H2) = 8 ∧ (L − H2) / L &lt; (L − H1) / L</code>.</p><p>All proofs are machine-checked in <code>HealthyLongevityNAMResolution.lean</code> (1,183 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20049-healthy-longevity-nam-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "aging",
     "public-health",
     "hlth-20049"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1056/NEJMp1912298",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
